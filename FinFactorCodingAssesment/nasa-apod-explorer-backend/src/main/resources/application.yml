@@ -1,0 +1,11 @@
+nasa:
+  api:
+    base-url: https://api.nasa.gov/planetary/apod
+    key: ${NASA_API_KEY}
+
+spring:
+  cache:
+    type: caffeine
+    cache-names: apodCache
+  caffeine:
+    spec: maximumSize=100,expireAfterWrite=12h
